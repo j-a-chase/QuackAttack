@@ -1,2 +1,7 @@
 # python files
 __pycache__/
+
+# build files
+runtime/python
+QuackAttack/
+*.zip

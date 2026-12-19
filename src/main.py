@@ -9,12 +9,8 @@
 from core import SoundManager, InputMonitor, TrayApplication
 
 from pathlib import Path
-import sys
 
-if getattr(sys, "frozen", False):
-    BASE = Path(sys._MEIPASS) # pyright: ignore[reportAttributeAccessIssue]
-else:
-    BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent
 
 def main() -> None:
     """
